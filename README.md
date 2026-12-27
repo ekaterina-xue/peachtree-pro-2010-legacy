@@ -62,3 +62,4 @@ Set the company period dates and the chart of accounts properly before the first
 Peachtree and Peachtree Pro are trademarks of their respective owners. Peachtree Pro 2010 Legacy is a legacy desktop accounting product for Windows 10 and 11. This page is an independent write-up by a long-time user and is not affiliated with the vendor.
 
 <!-- m:9e142bb922 -->
+
